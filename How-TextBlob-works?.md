@@ -14,20 +14,7 @@ TextBlob performs various functions and steps in the backend to provide polarity
 
 * Implementation of Tokenization using TextBlob:
 
-`from textblob import TextBlob
-document = "In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals. Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its"
-
-text_blob_object = TextBlob(document)
-document_sentence = text_blob_object.sentences
-print(document_sentence)
-print(len(document_sentence))
-
-Result:
-[Sentence("In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals."), Sentence("Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its")]
-`
-
-python
-Copy code
+```python
 from textblob import TextBlob
 
 document = "In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals. Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its"
@@ -36,8 +23,3 @@ text_blob_object = TextBlob(document)
 document_sentence = text_blob_object.sentences
 print(document_sentence)
 print(len(document_sentence))
-
-Result:
-[Sentence("In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals."), Sentence("Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its")]
-Lemmatization: To handle the different forms of words in a sentence, TextBlob performs lemmatization. Lemmatization reduces words to their root forms. To perform lemmatization using TextBlob, the Word object is used.
-These are some of the key aspects of how TextBlob works to analyze and process textual data, providing valuable insights and results.
