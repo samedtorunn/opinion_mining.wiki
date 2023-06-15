@@ -23,3 +23,6 @@ text_blob_object = TextBlob(document)
 document_sentence = text_blob_object.sentences
 print(document_sentence)
 print(len(document_sentence))
+
+[Sentence("In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals."), Sentence("Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its")]
+
