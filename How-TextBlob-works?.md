@@ -34,3 +34,5 @@ To handle the different forms of words in a sentence, TextBlob performs lemmatiz
 
 These are some of the key aspects of how TextBlob works to analyze and process textual data, providing valuable insights and results.
 
+
+Reference: Abhishek Akshay Chaudhri, S. S. Saranya, Sparsh Dubey. (2021). Implementation Paper on Analyzing COVID-19 Vaccines on Twitter Dataset Using Tweepy and Text Blob. Annals of the Romanian Society for Cell Biology, 8393–8396. Retrieved from https://www.annalsofrscb.ro/index.php/journal/article/view/2381
