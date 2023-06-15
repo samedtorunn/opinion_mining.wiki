@@ -2,18 +2,24 @@
 
 * Users should be able to query opinions for specific topics, such as products, services, elections, celebrities, and sports clubs.
 * The system should have a homepage where users can enter a keyword, start date, and finish date for analysis.
-* The system should include a "Mine" button that initiates the analysis process when clicked.
+* The system should include a "Mine" button that initiates the fetching and analysis process when clicked.
 * The system should be able to fetch information from one or more social media platforms such as Twitter, Reddit, and Instagram.
 * The system should have an opinions page that displays the analysis results.
 * The system should perform sentiment analysis on the opinions retrieved from Reddit, categorizing them as positive, negative, or neutral.
+* The system should preprocess the data before starting analyze.
+* The system should have an algorithm to score the sentiments of a post.
+* The preprocessing should include spelling correction, noun phrase extraction, stop word extraction.
+* The system should only include the sentiments of texts that have less than 0.3 subjectivity.
 * The opinions page should include a sentiment table that summarizes the sentiments (positive, neutral, negative) found in the collected opinions.
 * The opinions page should present a graphical representation of the daily trends of opinions over the specified timeframe in the form of a trends graph.
 * The trends graph should include linear regression lines to aid in visualizing the sentiment trends.
 * The opinions page should include a word cloud that visually represents the most commonly used words in the collected opinions.
 * The opinions page should display individual opinion posts as cards, including the title, a truncated portion of the text (if available), and the sentiment of the opinion.
-* Users should be able to scroll through the cards to read different opinions shared by users.
+* Users shall be able to scroll through the cards to read different opinions shared by users.
+* Users shall be able to click and navigate the analyzed posts.
+* Users shall be able to see ratings of the singular posts.
+* Users shall be able to make another query to compare another keyword with the analyzed one, within the same time interval.
 * The system should be able to analyze the trends changing opinions over time, such as those related to sports and elections.
-* The collected opinions should be presented in an easily accessible and understandable format.
 * The system should be able to collect up-to-date information from the internet.
 * The system should not allow any user to query a keyword more than 10 times in a minute.
 
@@ -31,7 +37,7 @@
 ### Reliability:
 
 * The system should have mechanisms to handle and recover from system failures or errors gracefully.
-* The system should be designed to minimize downtime and ensure high availability.
+* The system should be designed to be running 7/24.
 
 ### Usability:
 
@@ -39,12 +45,14 @@
 * The system should provide clear instructions and guidance to users on how to use the application effectively.
 * The system should have responsive design to ensure a consistent user experience across different devices and screen sizes.
 
+
 ### Maintainability:
 
+* Users shall be able to toggle of wordcloud and posts section to compare the graphs better.
 * The system should follow coding standards and best practices to ensure code readability and maintainability.
 * The system should be well-documented with clear and up-to-date documentation to aid in system maintenance and future enhancements.
 * The system should minimize code duplication and enforce a modular design to facilitate easier maintenance and code reuse.
 
 ### Testing and Debugging:
 
-* The system should be thoroughly tested and debugged.
+* The system should be thoroughly tested with unit tests and debugged.
