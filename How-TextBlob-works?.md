@@ -6,9 +6,9 @@ TextBlob performs various functions and steps in the backend to provide polarity
 
 1. Data Cleaning: TextBlob starts by cleaning the data, which involves:
 
-> a) Removing @, #, and URLs from the tweets.
-> b) Removing dates from the tweets.
-> c) Extracting interesting and non-trivial data from non-structured data.
+* a) Removing @, #, and URLs from the tweets.
+* b) Removing dates from the tweets.
+* c) Extracting interesting and non-trivial data from non-structured data.
 
 Tokenization: This process involves breaking down sentences into separate words, where each word is considered a token. TextBlob simplifies tokenization.
 
