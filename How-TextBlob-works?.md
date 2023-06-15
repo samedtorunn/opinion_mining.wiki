@@ -6,14 +6,25 @@ TextBlob performs various functions and steps in the backend to provide polarity
 
 1. Data Cleaning: TextBlob starts by cleaning the data, which involves:
 
-* a) Removing @, #, and URLs from the tweets.
-* b) Removing dates from the tweets.
-* c) Extracting interesting and non-trivial data from non-structured data.
+* Removing @, #, and URLs from the tweets.
+* Removing dates from the tweets.
+* Extracting interesting and non-trivial data from non-structured data.
 
-Tokenization: This process involves breaking down sentences into separate words, where each word is considered a token. TextBlob simplifies tokenization.
+2. Tokenization: This process involves breaking down sentences into separate words, where each word is considered a token. TextBlob simplifies tokenization.
 
-Implementation of Tokenization using TextBlob:
+* Implementation of Tokenization using TextBlob:
+`from textblob import TextBlob
 
+document = "In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals. Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its"
+
+text_blob_object = TextBlob(document)
+document_sentence = text_blob_object.sentences
+print(document_sentence)
+print(len(document_sentence))
+
+Result:
+[Sentence("In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals."), Sentence("Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its")]
+`
 python
 Copy code
 from textblob import TextBlob
