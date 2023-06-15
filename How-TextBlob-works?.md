@@ -4,13 +4,15 @@ At its core, TextBlob relies on the NLTK framework. It provides functionalities 
 
 TextBlob performs various functions and steps in the backend to provide polarity results. Here are some of the key processes it undergoes:
 
-### 1. Data Cleaning: TextBlob starts by cleaning the data, which involves:
+### 1. Data Cleaning: 
+TextBlob starts by cleaning the data, which involves:
 
 * Removing @, #, and URLs from the tweets.
 * Removing dates from the tweets.
 * Extracting interesting and non-trivial data from non-structured data.
 
-### 2. Tokenization: This process involves breaking down sentences into separate words, where each word is considered a token. TextBlob simplifies tokenization.
+### 2. Tokenization: 
+This process involves breaking down sentences into separate words, where each word is considered a token. TextBlob simplifies tokenization.
 
 * Implementation of Tokenization using TextBlob:
 
@@ -25,4 +27,10 @@ print(document_sentence)
 print(len(document_sentence))
 
 [Sentence("In computer science, artificial intelligence (AI), sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals."), Sentence("Computer science defines AI research as the study of \"intelligent agents\": any device that perceives its environment and takes actions that maximize its")]
+```
+
+### 3. Lemmatization: 
+To handle the different forms of words in a sentence, TextBlob performs lemmatization. Lemmatization reduces words to their root forms. To perform lemmatization using TextBlob, the Word object is used.
+
+These are some of the key aspects of how TextBlob works to analyze and process textual data, providing valuable insights and results.
 
