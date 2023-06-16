@@ -22,6 +22,9 @@
 * The system should be able to analyze the trends changing opinions over time, such as those related to sports and elections.
 * The system should be able to collect up-to-date information from the internet.
 * The system should not allow any user to query a keyword more than 10 times in a minute.
+* The system should recognize emojis in posts.
+* The system should include emojis when creating a score for sentiment.
+
 
 ## Non-Functional Requirements:
 
