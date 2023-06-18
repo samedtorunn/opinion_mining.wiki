@@ -13,4 +13,17 @@ In addition to the core functionality, I aim to continuously enhance the tool ba
 ### Homepage
 <img width="1437" alt="image" src="https://github.com/samedtorunn/opinion_mining/assets/33091148/481f9989-018a-4a3a-9ffa-8f0159f6dee5">
 
+### Results Page
+<img width="1439" alt="image" src="https://github.com/samedtorunn/opinion_mining/assets/33091148/0ecbe35e-9b94-43a5-a5d6-754cc4ca2117">
+
+### Trend Graph
+<img width="1230" alt="image" src="https://github.com/samedtorunn/opinion_mining/assets/33091148/22fe7576-9550-49f5-95e9-929dba070b55">
+
+### Word Cloud
+<img width="1161" alt="image" src="https://github.com/samedtorunn/opinion_mining/assets/33091148/e55bda40-22e7-449d-a09f-465e4a9bda3a">
+
+### Analysis per Post
+<img width="1176" alt="image" src="https://github.com/samedtorunn/opinion_mining/assets/33091148/be6e6bb1-3c9f-4f23-8633-3755d6946a3d">
+
+
 
