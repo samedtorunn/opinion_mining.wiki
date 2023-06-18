@@ -1,6 +1,6 @@
 ## Functional Requirements:
 
-[] Users should be able to query opinions for specific topics, such as products, services, elections, celebrities, and sports clubs.
+[ ] Users should be able to query opinions for specific topics, such as products, services, elections, celebrities, and sports clubs.
 [] The system should have a homepage where users can enter a keyword, start date, and finish date for analysis.
 [] The system should include a "Mine" button that initiates the fetching and analysis process when clicked.
 [] The system should be able to fetch information from one or more social media platforms such as Twitter, Reddit, and Instagram.
