@@ -10,7 +10,7 @@
 - [x] The system should preprocess the data before starting analyze.
 - [x] The system should have an algorithm to score the sentiments of a post.
 - [x] The preprocessing should include spelling correction, noun phrase extraction, stop word extraction.
-- [x] The system should only include the sentiments of texts that have less than 0.3 subjectivity.
+- [x] The system should only include the sentiments of texts that have less than 0.5 subjectivity.
 - [x] The opinions page should include a sentiment table that summarizes the sentiments (positive, neutral, negative) found in the collected opinions.
 - [x] The opinions page should present a graphical representation of the daily trends of opinions over the specified timeframe in the form of a trends graph.
 - [x] The trends graph should include linear regression lines to aid in visualizing the sentiment trends.
@@ -35,8 +35,7 @@
 
 ### Performance:
 
-- [x] The system should be able to handle a large number of concurrent user requests without significant performance degradation.
-- [x] The system should have efficient algorithms and data structures to process and analyze opinions in a timely manner.
+- [x] The system should be able to handle up to 30 requests by users.
 
 ### Reliability:
 
@@ -46,17 +45,16 @@
 ### Usability:
 
 - [x] The system should have a user-friendly and intuitive interface that is easy to navigate and understand.
-- [x] The system should provide clear instructions and guidance to users on how to use the application effectively.
 - [x] The system should have responsive design to ensure a consistent user experience across different devices and screen sizes.
+- [x] Users shall be able to toggle of word cloud and posts section to compare the graphs better.
 
 
 ### Maintainability:
 
-- [x] Users shall be able to toggle of wordcloud and posts section to compare the graphs better.
 - [x] The system should follow coding standards and best practices to ensure code readability and maintainability.
 - [x] The system should be well-documented with clear and up-to-date documentation to aid in system maintenance and future enhancements.
 - [x] The system should minimize code duplication and enforce a modular design to facilitate easier maintenance and code reuse.
 
 ### Testing and Debugging:
 
-- [x] The system should be thoroughly tested with unit tests and debugged.
+- [x] The system should be thoroughly tested with unit tests.
