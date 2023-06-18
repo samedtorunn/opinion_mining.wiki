@@ -4,7 +4,9 @@ Opinion Miner is a simple web application that mines and analyzes opinions on an
 Upon launching the application, you'll be greeted by the home page. Here you can:
 
 **Enter a Query:** You can search for opinions on a particular topic. For example, if you're interested in what Reddit users are saying about Bitcoin, you could type Bitcoin into the query bar.
-Select Date Range: Pick a start and an end date for which you want to see opinions.
+
+**Select Date Range:** Pick a start and an end date for which you want to see opinions.
+
 **Mine:** Click the Mine button to start the mining process. This might take a while, depending on the volume of data for the given topic and date range.
 
 ## Opinions Page
